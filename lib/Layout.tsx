@@ -12,12 +12,10 @@ export default function Layout({ children }: PropsWithChildren) {
   }, []);
 
   return (
-    <>
-      <div className={cx("layout", manrope.className)}>
-        <Header />
-        {children}
-        <Footer />
-      </div>
-    </>
+    <div className={cx("layout", manrope.className)}>
+      <Header />
+      {children}
+      <Footer />
+    </div>
   );
 }
