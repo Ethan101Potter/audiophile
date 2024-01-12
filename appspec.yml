@@ -3,5 +3,5 @@ os: linux
 hooks:
   AfterInstall:
     - location: scripts/after-install.sh
-      timeout: 300
+      timeout: 900
       runas: ec2-user
